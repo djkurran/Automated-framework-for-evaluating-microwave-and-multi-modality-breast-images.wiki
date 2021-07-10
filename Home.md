@@ -13,3 +13,5 @@ The growing field of medical microwave imaging has resulted in numerous approach
 [2. Microwave tomography – heterogeneously dense breast]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/2.-Microwave-tomography-heterogeneously-dense-breast)
 
 [3. Microwave radar – fatty breast](https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/3.-Microwave-radar-fatty-breast)
+
+[4. Microwave radar – dense breast](https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/4.-Microwave-radar-dense-breast)

@@ -17,3 +17,5 @@ The growing field of medical microwave imaging has resulted in numerous approach
 [4. Microwave radar – dense breast](https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/4.-Microwave-radar-dense-breast)
 
 [5. Microwave radar 3D – comparing results - relative permittivity estimates 4.47 with 7](https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/5.-Microwave-radar-3D-comparing-results-relative-permittivity-estimates-4.47-with-7)
+
+[6. Microwave radar 3D – comparing results - relative permittivity estimates 4.47 with 16](https://github.com/djkurran/MWSegEval/wiki/6.-Microwave-radar-3D-comparing-results-relative-permittivity-estimates-4.47-with-16)

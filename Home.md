@@ -11,6 +11,12 @@ The growing field of medical microwave imaging has resulted in numerous approach
 
 Figure 1. Overview of automated workflow for evaluating microwave and multi-modality breast images.
 
+## Overview
+
+A suite of metrics are described in detail. The power of the approach and utility of the metrics is demonstrated with a series of examples. Each example provides the reference model, test model, results of applying the segmentation, and application of the appropriate metrics.
+
+## Take-home messages
+
 1.	Microwave imaging techniques, including a growing body of work in multi-modality imaging, require objective methods to evaluate and compare results.
 2.	An unsupervised machine learning approach provides a consistent framework for analyzing multiple types of images, specifically extracting regions of interest corresponding to different tissue types.
 3.	Application of a set of metrics to the analyzed images provides a cohesive approach to evaluating radar, microwave tomography, ultrasound and multi-modality images.

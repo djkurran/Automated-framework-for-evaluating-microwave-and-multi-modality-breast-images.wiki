@@ -13,7 +13,7 @@ Figure 1. Overview of automated workflow for evaluating microwave and multi-moda
 
 ### Overview
 
-An automated workflow for evaluating microwave and multi-modality breast images is presented. The workflow is summarized in figure 1. A suite of metrics are described in detail. The power of the approach and utility of the metrics is demonstrated with a series of examples. Each example provides the reference model, test model, results of applying the segmentation, and application of the appropriate metrics.
+An automated workflow for evaluating microwave and multi-modality breast images is summarized in figure 1. A suite of metrics are described in detail in section 1. The power of the approach and utility of the metrics is demonstrated with a series of examples presented in sections 2 to 8. Each example provides the reference model, test model, results of applying the segmentation, and application of the appropriate metrics.
 
 ### Take-home messages
 

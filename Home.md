@@ -27,16 +27,19 @@ An image analysis framework is comprised of an automated workflow for evaluating
 
 [1. Description of metrics]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/1.-Description-of-Metrics)
 
-[2. Microwave tomography – heterogeneously dense breast]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/2.-Microwave-tomography-heterogeneously-dense-breast)
+[2. Application to microwave tomography: Heterogeneously dense breast example]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/2.-Application-to-microwave-tomography-:-Heterogeneously-dense-breast-example)
 
-[3. Microwave radar – fatty breast](https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/3.-Microwave-radar-fatty-breast)
+[3. Application to microwave radar images: Fatty breast example]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/3.-Application-to-microwave-radar-images:-Fatty-breast-example)
 
-[4. Microwave radar – dense breast](https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/4.-Microwave-radar-dense-breast)
+[4. Application to microwave radar images: Dense breast example]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/4.-Application-to-microwave-radar-images:-Dense-breast-example)
 
-[5. Microwave radar 3D – comparing results - relative permittivity estimates 4.47 with 7](https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/5.-Microwave-radar-3D-comparing-results-relative-permittivity-estimates-4.47-with-7)
+[5. Application to 3D microwave radar images: Measuring changes within a reconstruction (Case 1)]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/5.-Application-to-3D-microwave-radar-images:-Measuring-changes-within-a-reconstruction-(Case-1))
 
-[6. Microwave radar 3D – comparing results - relative permittivity estimates 4.47 with 16](https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/6.-Microwave-radar-3D-comparing-results-relative-permittivity-estimates-4.47-with-16)
+[6. Application to 3D microwave radar images: Measuring changes within a reconstruction (Case 2)]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/6.-Application-to-3D-microwave-radar-images:-Measuring-changes-within-reconstructions-(Case-2))
 
-[7. Ultrasound – fatty breast](https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/7.-Ultrasound-fatty-breast)
+[7. Application to ultrasound images: Fatty breast example]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/7.-Application-to-ultrasound-images:-Fatty-breast-example)
 
-[8. Ultrasound – dense breast](https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/8.-Ultrasound-dense-breast)
+[8. Application to ultrasound images: Dense breast example]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/8.-Application-to-ultrasound-images:-Dense-breast-example)
+
+[9. References]( https://github.com/djkurran/Automated-framework-for-evaluating-microwave-and-multi-modality-breast-images/wiki/9.-References)
+

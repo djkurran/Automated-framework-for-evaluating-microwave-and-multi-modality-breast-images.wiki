@@ -20,7 +20,7 @@
 
 10.	Zhou Wang, A. C. Bovik, H. R. Sheikh and E. P. Simoncelli, "Image quality assessment: from error visibility to structural similarity," in IEEE Transactions on Image Processing, vol. 13, no. 4, pp. 600-612, April 2004, doi: 10.1109/TIP.2003.819861.
 
-11.	D. Kurrant, M. Omer, E. Fear. “Automated framework for evaluating microwave and multi-modality breast images”. IEEE Journal of Electromagnetics, RF and Microwaves in Medicine and Biology, 2022, (Submitted for review).
+11.	D. Kurrant, M. Omer, E. Fear. “Automated workflow for evaluating microwave and multi-modality breast images”. IEEE Journal of Electromagnetics, RF and Microwaves in Medicine and Biology, 2023, (Submitted for review).
 
 12.	N. Abdollahi, D. Kurrant, P. Mojabi, M. Omer, E. Fear, and J. LoVetri, "Incorporation of Ultrasonic Prior Information for Improving Quantitative Microwave Imaging of Breast," IEEE Journal on Multiscale and Multiphysics Computational Techniques, vol. 4, pp. 98-110, 2019, doi: 10.1109/JMMCT.2019.2905344.
 

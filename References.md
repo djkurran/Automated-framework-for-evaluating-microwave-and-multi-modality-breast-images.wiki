@@ -56,3 +56,5 @@
 27.	P. Mojabi and J. LoVetri, "Composite Tissue-Type and Probability Image for Ultrasound and Microwave Tomography," in IEEE Journal on Multiscale and Multiphysics Computational Techniques, vol. 1, pp. 26-35, 2016, doi: 10.1109/JMMCT.2016.2560625.
 
 28.	S. Lloyd, "Least squares quantization in PCM," in IEEE Transactions on Information Theory, vol. 28, no. 2, pp. 129-137, March 1982, doi: 10.1109/TIT.1982.1056489.
+
+29.	E. Porter and D. O'Loughlin, "Pathway to Demonstrating Clinical Efficacy of Microwave Breast Imaging: Qualitative and Quantitative Performance Assessment," in IEEE Journal of Electromagnetics, RF and Microwaves in Medicine and Biology, vol. 6, no. 4, pp. 439-448, Dec. 2022, doi: 10.1109/JERM.2022.3218756.
